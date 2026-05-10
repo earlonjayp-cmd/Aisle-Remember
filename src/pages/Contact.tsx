@@ -55,8 +55,8 @@ export const Contact: React.FC = () => {
               <div>
                 <h4 className="font-serif text-xl mb-1">Visit Us</h4>
                 <p className="text-sm font-light text-brand-black/60 leading-relaxed">
-                  The White Atelier, Suit 402 <br />
-                  128 Kensington High St, London W8 5RL
+                  PSAU Magalang Pampanga <br />
+                  
                 </p>
                 <a href="#" className="inline-flex items-center gap-1 text-[10px] text-gold font-bold uppercase mt-2 hover:translate-x-1 transition-transform">
                   View on maps <ExternalLink size={10} />
