@@ -88,9 +88,9 @@ export const Home: React.FC = () => {
 
         <div className="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
-            { name: 'Artisanal Keepsakes', cat: 'Keepsakes', img: '/wooden_combs.png' },
-            { name: 'Ceremony Elegance', cat: 'Ceremony', img: '/native_fan.png' },
-            { name: 'Modern Accessories', cat: 'Hair Accessories', img: '/claw_clips.png' }
+            { name: 'Artisanal Keepsakes', cat: 'Keepsakes', img: '/images/wooden_combs.png' },
+            { name: 'Ceremony Elegance', cat: 'Ceremony', img: '/images/native_fan.png' },
+            { name: 'Modern Accessories', cat: 'Hair Accessories', img: '/images/claw_clips.png' }
           ].map((item, idx) => (
             <motion.div 
               key={idx}
