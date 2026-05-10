@@ -70,8 +70,8 @@ export const Contact: React.FC = () => {
               </div>
               <div>
                 <h4 className="font-serif text-xl mb-1">Write to Us</h4>
-                <p className="text-sm font-light text-brand-black/60">hello@aisleandremember.com</p>
-                <p className="text-sm font-light text-brand-black/60">concierge@aisleandremember.com</p>
+                <p className="text-sm font-light text-brand-black/60">Gly@aisleandremember.com</p>
+                <p className="text-sm font-light text-brand-black/60">Glygly@aisleandremember.com</p>
               </div>
             </div>
 
@@ -81,7 +81,7 @@ export const Contact: React.FC = () => {
               </div>
               <div>
                 <h4 className="font-serif text-xl mb-1">Call Us</h4>
-                <p className="text-sm font-light text-brand-black/60">+44 (0) 20 7946 0123</p>
+                <p className="text-sm font-light text-brand-black/60">+63 933 677 4341</p>
                 <p className="text-sm font-light text-brand-black/60">Mon - Fri, 9am - 6pm GMT</p>
               </div>
             </div>
